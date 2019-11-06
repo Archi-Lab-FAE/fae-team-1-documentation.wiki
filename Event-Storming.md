@@ -1,0 +1,1 @@
+[Event Storming](https://github.com/Archi-Lab-FAE/fae-team-1-documentation/blob/master/2019-11-06-Team1-EventStorming.md)
