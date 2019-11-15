@@ -1,4 +1,4 @@
-## Domain Vision Statement
+## Registrierung
 In unserer Domäne geht es Hauptsächlich um die Verwaltung und Erfassung von Daten.
 Nachdem das Heim eingewilligt hat, die App zu nutzen wird in unserer Domäne die Heimerfassung durchgeführt, hierzu gehören zum Beispiel:
 
