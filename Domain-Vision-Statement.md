@@ -11,3 +11,14 @@ Nachdem eine Person das GPS Tracking verwenden möchte werden die wichtigen Orte
 Es können Knöpfe vom Heim an bestimmte Orte oder an bestimmte Personen verteilt werden, damit diese bei Verdacht auf benötigte Hilfe für die Person, das Heim und die zugehörigen Personen mit einem Klick auf den Knopf benachrichtigen können.
 
 Diese Knöpfe müssen vorher im System erfasst werden.
+
+#### Anmerkungen SB 29.11. (bitte nach Bearbeitung löschen)
+* Domain Vision Statement: Ist noch nicht in einem Zustand, dass man es für ein Review an die Fachseite geben kann. Bitte achten auf: 
+   * Kontext der Applikation darstellen
+   * Konsistenz mit Glossar (einheitliche Begrifflichkeiten)
+   * Was **genau** ist und Zweck dieser Domain? 
+   * Was tut sie? 
+   * Welche Prozesse sind wichtig? 
+   * Welche Akteure sind betroffen? 
+   * Was sind zentrale Events? 
+* Wiki sollte irgendeine Art von Startpage haben
