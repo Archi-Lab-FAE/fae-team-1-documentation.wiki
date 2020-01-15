@@ -6,4 +6,4 @@
 * [Generated Glossary and Decisions](https://fae.archi-lab.io/)
 * [Build Pipeline Status](https://build.archi-lab.io/)
 * [Node-Red](https://node-red.fae.archi-lab.io/#flow/d5ac30bb.ee466)
-* [Sonar](sonar.archi-lab.io)
+* [Sonar](https://sonar.archi-lab.io/projects?sort=-analysis_date)
