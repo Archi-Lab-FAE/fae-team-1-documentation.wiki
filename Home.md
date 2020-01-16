@@ -1,6 +1,6 @@
 # Welcome to the fae-team-1-documentation wiki!
 
-# Domain Vision Statement - Registrierung
+## Domain Vision Statement - Registrierung
 
 Die Domäne Registrierung befasst sich mit der Aufnahme und Verwaltung von Daten zu [demenziell Erkrankten](https://fae.archi-lab.io/glossary/2019/11/15/Glossary-dementiell-Erkrankter.html) und den dazugehörigen [Kontaktpersonen](https://fae.archi-lab.io/glossary/2019/11/06/Glossary-Kontaktperson.html).
 
@@ -14,6 +14,13 @@ Zentrale Interaktionspunkte für die Domäne sind das Eintragen neuer [demenziel
 
 
 
-[API Endpoint](https://api.fae.archi-lab.io/team-1/demenziell-erkrankte)
-
-[Swagger API Documentation](https://api.fae.archi-lab.io/team-1/swagger-ui/index.html?url=/team-1/v3/api-docs)
+## relevante Links
+* [API Endpoint](https://api.fae.archi-lab.io/team-1/demenziell-erkrankte)
+* [Swagger API Documentation](https://api.fae.archi-lab.io/team-1/swagger-ui/index.html?url=/team-1/v3/api-docs)
+* [Code Repository](https://github.com/Archi-Lab-FAE/fae-team-1-service)
+* [Documentation Repository](https://github.com/Archi-Lab-FAE/fae-team-1-documentation)
+* [Glossary Repository](https://github.com/Archi-Lab-FAE/fae-global-documentation)
+* [Generated Glossary and Decisions](https://fae.archi-lab.io/)
+* [Build Pipeline Status](https://build.archi-lab.io/)
+* [Node-Red](https://node-red.fae.archi-lab.io/#flow/d5ac30bb.ee466)
+* [Sonar](https://sonar.archi-lab.io/projects?sort=-analysis_date)
