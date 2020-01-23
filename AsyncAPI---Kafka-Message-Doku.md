@@ -247,27 +247,27 @@ Information über einen neu im System Registrierten demenziell Erkrankten
     
       
 <tr>
-  <td>kontakPerson </td>
+  <td>kontaktpersonen </td>
   <td>array</td>
   <td>
     <table>
       <tr>
-        <td>ID</td>
+        <td>id</td>
         <td>String</td>
         <td><p>Eindeutiger Identifizierer</p></td>
       </tr>
       <tr>
-        <td>Vorname</td>
+        <td>vorname</td>
         <td>String</td>
         <td><p>Vorname der Kontaktperson</p></td>
       </tr>
       <tr>
-        <td>Nachname</td>
+        <td>nachname</td>
         <td>String</td>
         <td><p>Nachname der Kontaktperson</p></td>
       </tr>
       <tr>
-        <td>Telefonnummer</td>
+        <td>telefonnummer</td>
         <td>String</td>
         <td><p>Telefonnummer der Kontaktperson</p></td>
       </tr>
@@ -294,7 +294,7 @@ Information über einen neu im System Registrierten demenziell Erkrankten
   "id": "string",
   "name": "string",
   "vorname": "string",
-  "kontakPerson": []
+  "kontaktpersonen": []
 }
 ```
 
@@ -379,27 +379,27 @@ Information über eine Änderung eines im System hinterlegeten demenziell Erkran
     
       
 <tr>
-  <td>kontakPerson </td>
+  <td>kontaktpersonen </td>
   <td>array</td>
   <td>
     <table>
       <tr>
-        <td>ID</td>
+        <td>id</td>
         <td>String</td>
         <td><p>Eindeutiger Identifizierer</p></td>
       </tr>
       <tr>
-        <td>Vorname</td>
+        <td>vorname</td>
         <td>String</td>
         <td><p>Vorname der Kontaktperson</p></td>
       </tr>
       <tr>
-        <td>Nachname</td>
+        <td>nachname</td>
         <td>String</td>
         <td><p>Nachname der Kontaktperson</p></td>
       </tr>
       <tr>
-        <td>Telefonnummer</td>
+        <td>telefonnummer</td>
         <td>String</td>
         <td><p>Telefonnummer der Kontaktperson</p></td>
       </tr>
