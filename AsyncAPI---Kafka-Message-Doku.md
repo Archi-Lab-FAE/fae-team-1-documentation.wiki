@@ -311,7 +311,7 @@ Information über einen neu im System Registrierten demenziell Erkrankten
   "id": "string",
   "name": "string",
   "vorname": "string",
-  "kontaktpersonen": []
+  "kontaktpersonen": [],
   "positionssender": []
 }
 ```
