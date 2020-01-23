@@ -275,7 +275,24 @@ Information über einen neu im System Registrierten demenziell Erkrankten
   <td><em>Any</em></td>
 </tr>
 
-
+<tr>
+  <td>positionssender</td>
+  <td>array</td>
+  <td>
+    <table>
+      <tr>
+        <td>id</td>
+        <td>String</td>
+        <td><p>Eindeutiger Identifizierer</p></td>
+      </tr>
+      <tr>
+        <td>letzteWartung</td>
+        <td>Date</td>
+        <td><p>Datum der letzten Wartung des Senders</p></td>
+      </tr>
+    </table></td>
+  <td><em>Any</em></td>
+</tr>
 
 
 
@@ -295,6 +312,7 @@ Information über einen neu im System Registrierten demenziell Erkrankten
   "name": "string",
   "vorname": "string",
   "kontaktpersonen": []
+  "positionssender": []
 }
 ```
 
@@ -409,6 +427,24 @@ Information über eine Änderung eines im System hinterlegeten demenziell Erkran
 
 
 
+<tr>
+  <td>positionssender</td>
+  <td>array</td>
+  <td>
+    <table>
+      <tr>
+        <td>id</td>
+        <td>String</td>
+        <td><p>Eindeutiger Identifizierer</p></td>
+      </tr>
+      <tr>
+        <td>letzteWartung</td>
+        <td>Date</td>
+        <td><p>Datum der letzten Wartung des Senders</p></td>
+      </tr>
+    </table></td>
+  <td><em>Any</em></td>
+</tr>
 
 
 
@@ -426,7 +462,8 @@ Information über eine Änderung eines im System hinterlegeten demenziell Erkran
   "id": "string",
   "name": "string",
   "vorname": "string",
-  "kontakPerson": []
+  "kontakPerson": [],
+  "positionssender": []
 }
 ```
 
