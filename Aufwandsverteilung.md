@@ -6,3 +6,6 @@ Person B
 
 Person C
 ![](https://github.com/Archi-Lab-FAE/fae-team-1-documentation/blob/master/PersonC.png)
+
+Person D
+![](https://github.com/Archi-Lab-FAE/fae-team-1-documentation/blob/master/ArbeitsaufwandPersonD.JPG)
