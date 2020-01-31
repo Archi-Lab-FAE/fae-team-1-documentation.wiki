@@ -1,6 +1,7 @@
 ---
 Event Storming
 ---
+![Event Storming visuell](https://github.com/Archi-Lab-FAE/fae-team-1-documentation/blob/master/Event%20Storming.png)
 Im folgenden sind die Ergebnisse des Event Stormings verschriftlicht.
 
 
